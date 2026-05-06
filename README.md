@@ -5,7 +5,7 @@ and overdue fines. Built following PSR-12 coding standards.
 
 ## Author
 
-- Your Full Name Here
+- Abegail R. Callos
 
 ## Requirements
 
@@ -16,7 +16,7 @@ and overdue fines. Built following PSR-12 coding standards.
 ## Installation
 
 1. Clone the repository
-   git clone https://github.com/your-username/2026-library-system-activity.git
+   git clone https://github.com/abby7callos/Library-System.git
 
 2. Import database/schema.sql into MySQL
 

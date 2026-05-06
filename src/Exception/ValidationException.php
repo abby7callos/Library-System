@@ -6,7 +6,7 @@ namespace App\Library\Exception;
 use InvalidArgumentException;
 
 /**
- * Exception thrown when input validation fails.
+ * Exception thrown when input valigit log --oneline --graph --alldation fails.
  *
  * @author Abegail R. Callos
  * @since 2026-05-04
